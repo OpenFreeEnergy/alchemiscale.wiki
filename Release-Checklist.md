@@ -14,3 +14,4 @@ To make a new release, follow the steps below, in order:
 - [ ] push release to PyPI
 - [ ] announce new release on stakeholder channels; include announcement of impending upgrade on prod instances
 - [ ] deploy prod instances using new Docker images
+- [ ] merge PR for new release on `conda-forge` feedstock once it is populated: https://github.com/conda-forge/alchemiscale-feedstock
